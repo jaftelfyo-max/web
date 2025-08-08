@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Tienda de Ropa</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #ffe4ec;
+            color: #333;
+        }
+        header {
+            background-color: #ff5ca2;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        header img {
+            width: 80px;
+            height: auto;
+            display: block;
+            margin: 0 auto 10px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 1.8rem;
+        }
+        .catalogo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .producto {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .producto:hover {
+            transform: scale(1.05);
+        }
+        .producto img {
+            width: 100%;
+            height: auto;
+        }
+        .producto h3 {
+            margin: 10px 0;
+        }
+        .precio {
+            color: #ff5ca2;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" alt="Logo de la tienda">
+        <h1>Mi Tienda de Ropa</h1>
+        <p>Moda para todos los estilos</p>
+    </header>
+
+    <section class="catalogo">
+        <div class="producto">
+            <img src="ropa1.jpg" alt="Producto 1">
+            <h3>Vestido Rosa</h3>
+            <p class="precio">$25.00</p>
+        </div>
+        <div class="producto">
+            <img src="ropa2.jpg" alt="Producto 2">
+            <h3>Camisa Blanca</h3>
+            <p class="precio">$18.00</p>
+        </div>
+        <div class="producto">
+            <img src="ropa3.jpg" alt="Producto 3">
+            <h3>Pantalón Jeans</h3>
+            <p class="precio">$30.00</p>
+        </div>
+        <div class="producto">
+            <img src="ropa4.jpg" alt="Producto 4">
+            <h3>Falda Floral</h3>
+            <p class="precio">$20.00</p>
+        </div>
+    </section>
+
+</body>
+</html>
